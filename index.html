@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Folder Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="title-block">
+                <h2>新建目录结构</h2>
+            </div>
+            <div class="icon-brand">🦅</div>
+        </header>
+
+        <main>
+            <div class="control-group">
+                <label class="label-title">新增文件夹名称</label>
+                <div class="input-wrapper">
+                    <input type="text" id="parentFolderName" placeholder="例如：项目集" autocomplete="off">
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label class="label-title">子文件夹数量</label>
+                <div class="slider-input-container">
+                    <input type="range" id="rangeInput" min="0" max="20" value="0" class="range-slider">
+                    <div class="number-input-wrapper">
+                        <input type="number" id="subFolderCount" min="0" max="50" value="0">
+                    </div>
+                </div>
+            </div>
+
+            <div class="list-container">
+                <div class="list-header">
+                    <span class="list-title">预览命名</span>
+                    <div class="preset-group">
+                        <span class="action-text" id="btnSave">保存预设</span>
+                        <span class="divider">|</span>
+                        <span class="action-text" id="btnImport">读取预设</span>
+                    </div>
+                </div>
+                <div id="subFolderInputsContainer" class="scroll-area">
+                    <div class="empty-state">
+                        <div class="dash-box">请设置子文件夹数量</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-right">
+                <button id="btnClose" class="btn btn-secondary">关闭</button>
+                <button id="btnConfirm" class="btn btn-primary">创建文件夹</button>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
